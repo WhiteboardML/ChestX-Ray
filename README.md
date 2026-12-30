@@ -69,13 +69,10 @@ On first start the app creates one admin account:
 
 ## 👥 Contributors
 
-| Name | GitHub | Contribution |
-|---|---|---|
-| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Technical lead (AI and software), repository owner |
-| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Restructured the backend into layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), added the inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)) and the statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
-
-**Hackathon version (August 2026):** it used Qwen2.5-VL 7B, fine-tuned with QLoRA on chest X-rays. This repository has no scores for it. The code that loads it is in
-[this fork](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py); the weights are not in either repository.
+| Name | GitHub | Role | Contribution |
+|---|---|---|---|
+| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Technical lead | AI and software: X-ray, CT and MRI models, testing, and the web app |
+| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Software developer | Backend layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)), statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
 
 ---
 
@@ -222,8 +219,7 @@ A mark is not a diagnosis, and no mark does not mean the scan is normal.
 ## 🔬 Draft-Report Research Pipeline (MedGemma + consistency check)
 
 A research extension: MedGemma 1.5 4B drafts **Findings + Impression**. The app uses the model as Google published it;
-the code to fine-tune MedGemma with LoRA is ready but has not been run yet. The August 2026 hackathon version used a fine-tuned
-[Qwen2.5-VL 7B](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py).
+the code to fine-tune MedGemma with LoRA is ready but has not been run yet.
 The app compares the current X-ray with the prior study when one is given. The DenseNet classifier
 runs independently and its top finding is shown beside the draft. **Every output is a
 draft for a radiologist to edit, never a diagnosis.** Status and next steps are in
