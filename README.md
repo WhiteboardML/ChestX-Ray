@@ -67,6 +67,18 @@ On first start the app creates one admin account:
 
 ---
 
+## 👥 Contributors
+
+| Name | GitHub | Contribution |
+|---|---|---|
+| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Repository owner and main developer |
+| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Led the AI part at the August 2026 hackathon. Restructured the backend into layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), added the inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)) and the statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
+
+**Hackathon version (August 2026):** it used Qwen2.5-VL 7B, fine-tuned with QLoRA on about 3,000 tuberculosis X-rays. The code that loads it is in
+[Baxodir's fork](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py); the weights are not in either repository.
+
+---
+
 ## 📊 Project Presentation
 
 The slides for the National AI Hackathon in Navoi (August 2026):
@@ -210,8 +222,9 @@ A mark is not a diagnosis, and no mark does not mean the scan is normal.
 ## 🔬 Draft-Report Research Pipeline (MedGemma + consistency check)
 
 A research extension: MedGemma 1.5 4B drafts **Findings + Impression**. The app uses the model as Google published it;
-the code to fine-tune it with LoRA is ready, but **no fine-tuned model has been trained yet**.
-It compares the current X-ray with the prior study when one is given. The DenseNet classifier
+the code to fine-tune MedGemma with LoRA is ready but has not been run yet. The August 2026 hackathon version used a fine-tuned
+[Qwen2.5-VL 7B](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py).
+The app compares the current X-ray with the prior study when one is given. The DenseNet classifier
 runs independently and its top finding is shown beside the draft. **Every output is a
 draft for a radiologist to edit, never a diagnosis.** Status and next steps are in
 [PROGRESS.md](PROGRESS.md).
@@ -305,7 +318,7 @@ are fitted on local X-rays.
 | MedGemma 1.5 | 0.78 |
 | DenseNet-121 (saw this dataset in training, so flattering) | 0.85 |
 
-**Not done yet:** fine-tuning, scores on MIMIC-CXR, comparison with a prior X-ray (IU X-ray has none), and a radiologist's review.
+**Not done yet:** fine-tuning MedGemma, scores on MIMIC-CXR, comparison with a prior X-ray (IU X-ray has none), and a radiologist's review.
 
 ### Limitations
 - **Not validated for clinical use.** Research prototype; the thresholds and flags have not been
