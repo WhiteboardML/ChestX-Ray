@@ -71,11 +71,11 @@ On first start the app creates one admin account:
 
 | Name | GitHub | Contribution |
 |---|---|---|
-| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Repository owner and main developer |
-| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Led the AI part at the August 2026 hackathon. Restructured the backend into layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), added the inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)) and the statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
+| Kamolbek Obloberdiyev | [@k-obloberdiyev](https://github.com/k-obloberdiyev) | Technical lead (AI and software), repository owner |
+| Baxodir Abdumalikov | [@WhiteboardML](https://github.com/WhiteboardML) | Restructured the backend into layers ([9c6bc9d](https://github.com/k-obloberdiyev/AvicennaX/commit/9c6bc9d)), added the inference and report services ([e6f5a36](https://github.com/k-obloberdiyev/AvicennaX/commit/e6f5a36)) and the statistics page ([93bb40c](https://github.com/k-obloberdiyev/AvicennaX/commit/93bb40c)) |
 
-**Hackathon version (August 2026):** it used Qwen2.5-VL 7B, fine-tuned with QLoRA on about 3,000 tuberculosis X-rays. The code that loads it is in
-[Baxodir's fork](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py); the weights are not in either repository.
+**Hackathon version (August 2026):** it used Qwen2.5-VL 7B, fine-tuned with QLoRA on chest X-rays. This repository has no scores for it. The code that loads it is in
+[this fork](https://github.com/WhiteboardML/ChestX-Ray/blob/0.1-version/backend/core/vlm/vlm_engine.py); the weights are not in either repository.
 
 ---
 
